@@ -1,0 +1,75 @@
+[
+  {"name": "send_email", "description": "Send an email to someone right now."},
+  {"name": "draft_email", "description": "Write an email and save it as a draft without sending."},
+  {"name": "schedule_email", "description": "Send an email automatically at a later date and time."},
+  {"name": "reply_email", "description": "Reply to an email you received."},
+  {"name": "forward_email", "description": "Forward an existing email to another person."},
+  {"name": "search_email", "description": "Search your inbox for emails."},
+  {"name": "delete_email", "description": "Delete an email."},
+  {"name": "archive_email", "description": "Move an email out of the inbox into the archive."},
+
+  {"name": "send_sms", "description": "Send an SMS text message to a phone number."},
+  {"name": "send_slack_message", "description": "Post a message to a Slack channel or user."},
+  {"name": "send_whatsapp_message", "description": "Send a WhatsApp message."},
+  {"name": "post_tweet", "description": "Publish a post on X / Twitter."},
+
+  {"name": "create_event", "description": "Add a new event to the calendar."},
+  {"name": "update_event", "description": "Change the time, place or details of an existing calendar event."},
+  {"name": "cancel_event", "description": "Remove an event from the calendar."},
+  {"name": "list_events", "description": "List calendar events for a day or week."},
+  {"name": "find_free_time", "description": "Find open slots in the calendar."},
+  {"name": "send_meeting_invite", "description": "Invite people to a calendar event."},
+  {"name": "set_reminder", "description": "Create a reminder notification at a given time."},
+
+  {"name": "read_file", "description": "Read the contents of a file."},
+  {"name": "write_file", "description": "Write text to a file."},
+  {"name": "delete_file", "description": "Delete a file."},
+  {"name": "rename_file", "description": "Rename a file."},
+  {"name": "copy_file", "description": "Copy a file to another location."},
+  {"name": "search_files", "description": "Search for files by name."},
+  {"name": "zip_files", "description": "Compress files into a zip archive."},
+  {"name": "convert_pdf_to_text", "description": "Extract plain text from a PDF document."},
+
+  {"name": "create_task", "description": "Add an item to the to-do list."},
+  {"name": "complete_task", "description": "Mark a to-do item as done."},
+  {"name": "list_tasks", "description": "Show the to-do list."},
+  {"name": "assign_task", "description": "Assign a to-do item to a teammate."},
+
+  {"name": "add_contact", "description": "Save a new contact to the address book."},
+  {"name": "find_contact", "description": "Look up a contact's phone number or email."},
+  {"name": "update_contact", "description": "Edit an existing contact."},
+
+  {"name": "web_search", "description": "Search the web."},
+  {"name": "fetch_webpage", "description": "Download the content of a web page."},
+  {"name": "translate_text", "description": "Translate text into another language."},
+  {"name": "summarize_text", "description": "Summarize a long piece of text."},
+
+  {"name": "get_stock_price", "description": "Get the current price of a stock ticker."},
+  {"name": "convert_currency", "description": "Convert an amount between currencies."},
+  {"name": "create_invoice", "description": "Create an invoice to bill a customer."},
+  {"name": "pay_invoice", "description": "Pay an invoice you received."},
+  {"name": "get_account_balance", "description": "Check a bank account balance."},
+  {"name": "transfer_money", "description": "Transfer funds between bank accounts."},
+
+  {"name": "search_flights", "description": "Search for available flights."},
+  {"name": "book_flight", "description": "Book a specific flight."},
+  {"name": "book_hotel", "description": "Book a hotel room."},
+  {"name": "get_weather", "description": "Get the weather forecast for a location."},
+  {"name": "get_directions", "description": "Get directions between two places."},
+  {"name": "call_taxi", "description": "Request a taxi or rideshare pickup."},
+
+  {"name": "search_products", "description": "Search an online store for products."},
+  {"name": "add_to_cart", "description": "Add a product to the shopping cart."},
+  {"name": "place_order", "description": "Check out and buy the items in the cart."},
+  {"name": "track_package", "description": "Get the shipping status of an order."},
+  {"name": "return_item", "description": "Start a return for something you bought."},
+
+  {"name": "turn_on_lights", "description": "Turn on smart lights in a room."},
+  {"name": "set_thermostat", "description": "Set the thermostat temperature."},
+  {"name": "lock_door", "description": "Lock a smart door lock."},
+  {"name": "play_music", "description": "Play a song, artist or playlist on the speaker."},
+
+  {"name": "run_python", "description": "Run a Python code snippet."},
+  {"name": "query_database", "description": "Run a SQL query on a database."},
+  {"name": "create_github_issue", "description": "Open an issue in a GitHub repository."}
+]

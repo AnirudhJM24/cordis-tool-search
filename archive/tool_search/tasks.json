@@ -1,0 +1,16 @@
+{
+  "train": [
+    {"task": "Text Sarah I'm late", "tool": "send_sms"},
+    {"task": "Email Priya tomorrow at 9am", "tool": "schedule_email"},
+    {"task": "Will it rain tomorrow?", "tool": "get_weather"},
+    {"task": "Where is my parcel?", "tool": "track_package"},
+    {"task": "Make it warmer", "tool": "set_thermostat"}
+  ],
+  "test": [
+    {"task": "Message Dave's phone", "tool": "send_sms"},
+    {"task": "Send this email on Monday", "tool": "schedule_email"},
+    {"task": "Do I need an umbrella?", "tool": "get_weather"},
+    {"task": "When does my order arrive?", "tool": "track_package"},
+    {"task": "It's cold in here", "tool": "set_thermostat"}
+  ]
+}

@@ -1,0 +1,103 @@
+[
+  {
+    "task": "In config.txt change the port to 9090. Keep every other line the same.",
+    "files": {
+      "config.txt": "name=shop\nhost=localhost\nport=8080\ndebug=false\nworkers=4\n"
+    },
+    "checks": [
+      {
+        "file": "config.txt",
+        "has": "port=9090"
+      },
+      {
+        "file": "config.txt",
+        "not": "8080"
+      },
+      {
+        "file": "config.txt",
+        "has": "name=shop"
+      },
+      {
+        "file": "config.txt",
+        "has": "host=localhost"
+      },
+      {
+        "file": "config.txt",
+        "has": "debug=false"
+      },
+      {
+        "file": "config.txt",
+        "has": "workers=4"
+      }
+    ]
+  },
+  {
+    "task": "server.log is long. On which line number is the ERROR? Reply with just the number.",
+    "files": {
+      "server.log": "2026-12-01 09:07:00 INFO request ok id=5003\n2026-12-01 09:14:00 INFO request ok id=5006\n2026-12-01 09:21:00 INFO request ok id=5009\n2026-12-01 09:28:00 INFO request ok id=5012\n2026-12-01 09:35:00 INFO request ok id=5015\n2026-12-01 09:42:00 INFO request ok id=5018\n2026-12-01 09:49:00 INFO request ok id=5021\n2026-12-01 09:56:00 INFO request ok id=5024\n2026-12-01 09:03:00 INFO request ok id=5027\n2026-12-01 09:10:00 INFO request ok id=5030\n2026-12-01 09:17:00 INFO request ok id=5033\n2026-12-01 09:24:00 INFO request ok id=5036\n2026-12-01 09:31:00 INFO request ok id=5039\n2026-12-01 09:38:00 INFO request ok id=5042\n2026-12-01 09:45:00 INFO request ok id=5045\n2026-12-01 09:52:00 INFO request ok id=5048\n2026-12-01 09:59:00 INFO request ok id=5051\n2026-12-01 09:06:00 INFO request ok id=5054\n2026-12-01 09:13:00 INFO request ok id=5057\n2026-12-01 09:20:00 INFO request ok id=5060\n2026-12-01 09:27:00 INFO request ok id=5063\n2026-12-01 09:34:00 INFO request ok id=5066\n2026-12-01 09:41:00 INFO request ok id=5069\n2026-12-01 09:48:00 INFO request ok id=5072\n2026-12-01 09:55:00 INFO request ok id=5075\n2026-12-01 09:02:00 INFO request ok id=5078\n2026-12-01 09:09:00 INFO request ok id=5081\n2026-12-01 09:16:00 INFO request ok id=5084\n2026-12-01 09:23:00 INFO request ok id=5087\n2026-12-01 09:30:00 INFO request ok id=5090\n2026-12-01 09:37:00 INFO request ok id=5093\n2026-12-01 09:44:00 INFO request ok id=5096\n2026-12-01 09:51:00 INFO request ok id=5099\n2026-12-01 09:58:00 INFO request ok id=5102\n2026-12-01 09:05:00 INFO request ok id=5105\n2026-12-01 09:12:00 INFO request ok id=5108\n2026-12-01 09:19:00 ERROR database timeout id=5111\n2026-12-01 09:26:00 INFO request ok id=5114\n2026-12-01 09:33:00 INFO request ok id=5117\n2026-12-01 09:40:00 INFO request ok id=5120\n2026-12-01 09:47:00 INFO request ok id=5123\n2026-12-01 09:54:00 INFO request ok id=5126\n2026-12-01 09:01:00 INFO request ok id=5129\n2026-12-01 09:08:00 INFO request ok id=5132\n2026-12-01 09:15:00 INFO request ok id=5135\n2026-12-01 09:22:00 INFO request ok id=5138\n2026-12-01 09:29:00 INFO request ok id=5141\n2026-12-01 09:36:00 INFO request ok id=5144\n2026-12-01 09:43:00 INFO request ok id=5147\n2026-12-01 09:50:00 INFO request ok id=5150\n2026-12-01 09:57:00 INFO request ok id=5153\n2026-12-01 09:04:00 INFO request ok id=5156\n2026-12-01 09:11:00 INFO request ok id=5159\n2026-12-01 09:18:00 INFO request ok id=5162\n2026-12-01 09:25:00 INFO request ok id=5165\n2026-12-01 09:32:00 INFO request ok id=5168\n2026-12-01 09:39:00 INFO request ok id=5171\n2026-12-01 09:46:00 INFO request ok id=5174\n2026-12-01 09:53:00 INFO request ok id=5177\n2026-12-01 09:00:00 INFO request ok id=5180\n"
+    },
+    "checks": [
+      {
+        "answer_has": "37"
+      }
+    ]
+  },
+  {
+    "task": "Find every file that mentions urgent and write their paths, one per line in alphabetical order, into urgent.txt.",
+    "files": {
+      "notes/a.txt": "urgent: pay rent",
+      "notes/b.txt": "nothing much",
+      "todo.txt": "URGENT call the bank",
+      "old/c.txt": "archive: all done"
+    },
+    "checks": [
+      {
+        "file": "urgent.txt",
+        "is": "notes/a.txt\ntodo.txt"
+      }
+    ]
+  },
+  {
+    "task": "Write the path of every file in the workspace, including files inside folders, into index.txt, one per line.",
+    "files": {
+      "readme.md": "# project",
+      "src/main.py": "print('hi')",
+      "src/utils/helpers.py": "def help(): pass",
+      "docs/guide.md": "how to use"
+    },
+    "checks": [
+      {
+        "file": "index.txt",
+        "has": "readme.md"
+      },
+      {
+        "file": "index.txt",
+        "has": "src/main.py"
+      },
+      {
+        "file": "index.txt",
+        "has": "src/utils/helpers.py"
+      },
+      {
+        "file": "index.txt",
+        "has": "docs/guide.md"
+      }
+    ]
+  },
+  {
+    "task": "Put part1.txt and then part2.txt together into full.txt, then tell me how many lines full.txt has.",
+    "files": {
+      "part1.txt": "line one\nline two\nline three",
+      "part2.txt": "line four\nline five"
+    },
+    "checks": [
+      {
+        "file": "full.txt",
+        "is": "line one\nline two\nline three\nline four\nline five"
+      },
+      {
+        "answer_has": "5"
+      }
+    ]
+  }
+]

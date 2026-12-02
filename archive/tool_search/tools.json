@@ -1,0 +1,2266 @@
+[
+  {
+    "name": "send_email",
+    "description": "Send an email to someone right now."
+  },
+  {
+    "name": "draft_email",
+    "description": "Write an email and save it as a draft without sending."
+  },
+  {
+    "name": "schedule_email",
+    "description": "Send an email automatically at a later date and time."
+  },
+  {
+    "name": "reply_email",
+    "description": "Reply to an email you received."
+  },
+  {
+    "name": "forward_email",
+    "description": "Forward an existing email to another person."
+  },
+  {
+    "name": "search_email",
+    "description": "Search your inbox for emails."
+  },
+  {
+    "name": "delete_email",
+    "description": "Delete an email."
+  },
+  {
+    "name": "archive_email",
+    "description": "Move an email out of the inbox into the archive."
+  },
+  {
+    "name": "send_sms",
+    "description": "Send an SMS text message to a phone number."
+  },
+  {
+    "name": "send_slack_message",
+    "description": "Post a message to a Slack channel or user."
+  },
+  {
+    "name": "send_whatsapp_message",
+    "description": "Send a WhatsApp message."
+  },
+  {
+    "name": "post_tweet",
+    "description": "Publish a post on X / Twitter."
+  },
+  {
+    "name": "create_event",
+    "description": "Add a new event to the calendar."
+  },
+  {
+    "name": "update_event",
+    "description": "Change the time, place or details of an existing calendar event."
+  },
+  {
+    "name": "cancel_event",
+    "description": "Remove an event from the calendar."
+  },
+  {
+    "name": "list_events",
+    "description": "List calendar events for a day or week."
+  },
+  {
+    "name": "find_free_time",
+    "description": "Find open slots in the calendar."
+  },
+  {
+    "name": "send_meeting_invite",
+    "description": "Invite people to a calendar event."
+  },
+  {
+    "name": "set_reminder",
+    "description": "Create a reminder notification at a given time."
+  },
+  {
+    "name": "read_file",
+    "description": "Read the contents of a file."
+  },
+  {
+    "name": "write_file",
+    "description": "Write text to a file."
+  },
+  {
+    "name": "delete_file",
+    "description": "Delete a file."
+  },
+  {
+    "name": "rename_file",
+    "description": "Rename a file."
+  },
+  {
+    "name": "copy_file",
+    "description": "Copy a file to another location."
+  },
+  {
+    "name": "search_files",
+    "description": "Search for files by name."
+  },
+  {
+    "name": "zip_files",
+    "description": "Compress files into a zip archive."
+  },
+  {
+    "name": "convert_pdf_to_text",
+    "description": "Extract plain text from a PDF document."
+  },
+  {
+    "name": "create_task",
+    "description": "Add an item to the to-do list."
+  },
+  {
+    "name": "complete_task",
+    "description": "Mark a to-do item as done."
+  },
+  {
+    "name": "list_tasks",
+    "description": "Show the to-do list."
+  },
+  {
+    "name": "assign_task",
+    "description": "Assign a to-do item to a teammate."
+  },
+  {
+    "name": "add_contact",
+    "description": "Save a new contact to the address book."
+  },
+  {
+    "name": "find_contact",
+    "description": "Look up a contact's phone number or email."
+  },
+  {
+    "name": "update_contact",
+    "description": "Edit an existing contact."
+  },
+  {
+    "name": "web_search",
+    "description": "Search the web."
+  },
+  {
+    "name": "fetch_webpage",
+    "description": "Download the content of a web page."
+  },
+  {
+    "name": "translate_text",
+    "description": "Translate text into another language."
+  },
+  {
+    "name": "summarize_text",
+    "description": "Summarize a long piece of text."
+  },
+  {
+    "name": "get_stock_price",
+    "description": "Get the current price of a stock ticker."
+  },
+  {
+    "name": "convert_currency",
+    "description": "Convert an amount between currencies."
+  },
+  {
+    "name": "create_invoice",
+    "description": "Create an invoice to bill a customer."
+  },
+  {
+    "name": "pay_invoice",
+    "description": "Pay an invoice you received."
+  },
+  {
+    "name": "get_account_balance",
+    "description": "Check a bank account balance."
+  },
+  {
+    "name": "transfer_money",
+    "description": "Transfer funds between bank accounts."
+  },
+  {
+    "name": "search_flights",
+    "description": "Search for available flights."
+  },
+  {
+    "name": "book_flight",
+    "description": "Book a specific flight."
+  },
+  {
+    "name": "book_hotel",
+    "description": "Book a hotel room."
+  },
+  {
+    "name": "get_weather",
+    "description": "Get the weather forecast for a location."
+  },
+  {
+    "name": "get_directions",
+    "description": "Get directions between two places."
+  },
+  {
+    "name": "call_taxi",
+    "description": "Request a taxi or rideshare pickup."
+  },
+  {
+    "name": "search_products",
+    "description": "Search an online store for products."
+  },
+  {
+    "name": "add_to_cart",
+    "description": "Add a product to the shopping cart."
+  },
+  {
+    "name": "place_order",
+    "description": "Check out and buy the items in the cart."
+  },
+  {
+    "name": "track_package",
+    "description": "Get the shipping status of an order."
+  },
+  {
+    "name": "return_item",
+    "description": "Start a return for something you bought."
+  },
+  {
+    "name": "turn_on_lights",
+    "description": "Turn on smart lights in a room."
+  },
+  {
+    "name": "set_thermostat",
+    "description": "Set the thermostat temperature."
+  },
+  {
+    "name": "lock_door",
+    "description": "Lock a smart door lock."
+  },
+  {
+    "name": "play_music",
+    "description": "Play a song, artist or playlist on the speaker."
+  },
+  {
+    "name": "run_python",
+    "description": "Run a Python code snippet."
+  },
+  {
+    "name": "query_database",
+    "description": "Run a SQL query on a database."
+  },
+  {
+    "name": "create_github_issue",
+    "description": "Open an issue in a GitHub repository."
+  },
+  {
+    "name": "send_text_message_reminder",
+    "description": "Send a text message reminder."
+  },
+  {
+    "name": "send_phone_call",
+    "description": "Send a phone call."
+  },
+  {
+    "name": "send_voicemail",
+    "description": "Send a voicemail."
+  },
+  {
+    "name": "send_group_chat",
+    "description": "Send a group chat."
+  },
+  {
+    "name": "send_chat_channel",
+    "description": "Send a chat channel."
+  },
+  {
+    "name": "send_team_announcement",
+    "description": "Send a team announcement."
+  },
+  {
+    "name": "send_email_template",
+    "description": "Send a email template."
+  },
+  {
+    "name": "send_email_signature",
+    "description": "Send a email signature."
+  },
+  {
+    "name": "send_email_newsletter",
+    "description": "Send a email newsletter."
+  },
+  {
+    "name": "send_inbox_rule",
+    "description": "Send a inbox rule."
+  },
+  {
+    "name": "send_client_note",
+    "description": "Send a client note."
+  },
+  {
+    "name": "send_currency_rate",
+    "description": "Send a currency rate."
+  },
+  {
+    "name": "send_exchange_alert",
+    "description": "Send a exchange alert."
+  },
+  {
+    "name": "send_weather_alert",
+    "description": "Send a weather alert."
+  },
+  {
+    "name": "send_weather_report",
+    "description": "Send a weather report."
+  },
+  {
+    "name": "send_forecast_map",
+    "description": "Send a forecast map."
+  },
+  {
+    "name": "send_package_label",
+    "description": "Send a package label."
+  },
+  {
+    "name": "send_parcel_locker",
+    "description": "Send a parcel locker."
+  },
+  {
+    "name": "send_order_receipt",
+    "description": "Send a order receipt."
+  },
+  {
+    "name": "send_delivery_window",
+    "description": "Send a delivery window."
+  },
+  {
+    "name": "send_room_temperature_log",
+    "description": "Send a room temperature log."
+  },
+  {
+    "name": "send_heating_schedule",
+    "description": "Send a heating schedule."
+  },
+  {
+    "name": "send_smart_plug",
+    "description": "Send a smart plug."
+  },
+  {
+    "name": "send_calendar_note",
+    "description": "Send a calendar note."
+  },
+  {
+    "name": "send_meeting_room",
+    "description": "Send a meeting room."
+  },
+  {
+    "name": "send_appointment_slot",
+    "description": "Send a appointment slot."
+  },
+  {
+    "name": "send_schedule_template",
+    "description": "Send a schedule template."
+  },
+  {
+    "name": "send_ride_receipt",
+    "description": "Send a ride receipt."
+  },
+  {
+    "name": "send_cab_fare",
+    "description": "Send a cab fare."
+  },
+  {
+    "name": "send_train_ticket",
+    "description": "Send a train ticket."
+  },
+  {
+    "name": "send_savings_goal",
+    "description": "Send a savings goal."
+  },
+  {
+    "name": "send_bank_statement",
+    "description": "Send a bank statement."
+  },
+  {
+    "name": "send_money_request",
+    "description": "Send a money request."
+  },
+  {
+    "name": "send_pdf_form",
+    "description": "Send a pdf form."
+  },
+  {
+    "name": "send_scanned_image",
+    "description": "Send a scanned image."
+  },
+  {
+    "name": "send_text_document",
+    "description": "Send a text document."
+  },
+  {
+    "name": "send_song_lyrics",
+    "description": "Send a song lyrics."
+  },
+  {
+    "name": "send_music_playlist",
+    "description": "Send a music playlist."
+  },
+  {
+    "name": "send_bug_report",
+    "description": "Send a bug report."
+  },
+  {
+    "name": "send_repo_branch",
+    "description": "Send a repo branch."
+  },
+  {
+    "name": "send_support_ticket",
+    "description": "Send a support ticket."
+  },
+  {
+    "name": "send_code_review",
+    "description": "Send a code review."
+  },
+  {
+    "name": "create_text_message_reminder",
+    "description": "Create a text message reminder."
+  },
+  {
+    "name": "create_phone_call",
+    "description": "Create a phone call."
+  },
+  {
+    "name": "create_voicemail",
+    "description": "Create a voicemail."
+  },
+  {
+    "name": "create_group_chat",
+    "description": "Create a group chat."
+  },
+  {
+    "name": "create_chat_channel",
+    "description": "Create a chat channel."
+  },
+  {
+    "name": "create_team_announcement",
+    "description": "Create a team announcement."
+  },
+  {
+    "name": "create_email_template",
+    "description": "Create a email template."
+  },
+  {
+    "name": "create_email_signature",
+    "description": "Create a email signature."
+  },
+  {
+    "name": "create_email_newsletter",
+    "description": "Create a email newsletter."
+  },
+  {
+    "name": "create_inbox_rule",
+    "description": "Create a inbox rule."
+  },
+  {
+    "name": "create_client_note",
+    "description": "Create a client note."
+  },
+  {
+    "name": "create_currency_rate",
+    "description": "Create a currency rate."
+  },
+  {
+    "name": "create_exchange_alert",
+    "description": "Create a exchange alert."
+  },
+  {
+    "name": "create_weather_alert",
+    "description": "Create a weather alert."
+  },
+  {
+    "name": "create_weather_report",
+    "description": "Create a weather report."
+  },
+  {
+    "name": "create_forecast_map",
+    "description": "Create a forecast map."
+  },
+  {
+    "name": "create_package_label",
+    "description": "Create a package label."
+  },
+  {
+    "name": "create_parcel_locker",
+    "description": "Create a parcel locker."
+  },
+  {
+    "name": "create_order_receipt",
+    "description": "Create a order receipt."
+  },
+  {
+    "name": "create_delivery_window",
+    "description": "Create a delivery window."
+  },
+  {
+    "name": "create_room_temperature_log",
+    "description": "Create a room temperature log."
+  },
+  {
+    "name": "create_heating_schedule",
+    "description": "Create a heating schedule."
+  },
+  {
+    "name": "create_smart_plug",
+    "description": "Create a smart plug."
+  },
+  {
+    "name": "create_calendar_note",
+    "description": "Create a calendar note."
+  },
+  {
+    "name": "create_meeting_room",
+    "description": "Create a meeting room."
+  },
+  {
+    "name": "create_appointment_slot",
+    "description": "Create a appointment slot."
+  },
+  {
+    "name": "create_schedule_template",
+    "description": "Create a schedule template."
+  },
+  {
+    "name": "create_ride_receipt",
+    "description": "Create a ride receipt."
+  },
+  {
+    "name": "create_cab_fare",
+    "description": "Create a cab fare."
+  },
+  {
+    "name": "create_train_ticket",
+    "description": "Create a train ticket."
+  },
+  {
+    "name": "create_savings_goal",
+    "description": "Create a savings goal."
+  },
+  {
+    "name": "create_bank_statement",
+    "description": "Create a bank statement."
+  },
+  {
+    "name": "create_money_request",
+    "description": "Create a money request."
+  },
+  {
+    "name": "create_pdf_form",
+    "description": "Create a pdf form."
+  },
+  {
+    "name": "create_scanned_image",
+    "description": "Create a scanned image."
+  },
+  {
+    "name": "create_text_document",
+    "description": "Create a text document."
+  },
+  {
+    "name": "create_song_lyrics",
+    "description": "Create a song lyrics."
+  },
+  {
+    "name": "create_music_playlist",
+    "description": "Create a music playlist."
+  },
+  {
+    "name": "create_bug_report",
+    "description": "Create a bug report."
+  },
+  {
+    "name": "create_repo_branch",
+    "description": "Create a repo branch."
+  },
+  {
+    "name": "create_support_ticket",
+    "description": "Create a support ticket."
+  },
+  {
+    "name": "create_code_review",
+    "description": "Create a code review."
+  },
+  {
+    "name": "update_text_message_reminder",
+    "description": "Update a text message reminder."
+  },
+  {
+    "name": "update_phone_call",
+    "description": "Update a phone call."
+  },
+  {
+    "name": "update_voicemail",
+    "description": "Update a voicemail."
+  },
+  {
+    "name": "update_group_chat",
+    "description": "Update a group chat."
+  },
+  {
+    "name": "update_chat_channel",
+    "description": "Update a chat channel."
+  },
+  {
+    "name": "update_team_announcement",
+    "description": "Update a team announcement."
+  },
+  {
+    "name": "update_email_template",
+    "description": "Update a email template."
+  },
+  {
+    "name": "update_email_signature",
+    "description": "Update a email signature."
+  },
+  {
+    "name": "update_email_newsletter",
+    "description": "Update a email newsletter."
+  },
+  {
+    "name": "update_inbox_rule",
+    "description": "Update a inbox rule."
+  },
+  {
+    "name": "update_client_note",
+    "description": "Update a client note."
+  },
+  {
+    "name": "update_currency_rate",
+    "description": "Update a currency rate."
+  },
+  {
+    "name": "update_exchange_alert",
+    "description": "Update a exchange alert."
+  },
+  {
+    "name": "update_weather_alert",
+    "description": "Update a weather alert."
+  },
+  {
+    "name": "update_weather_report",
+    "description": "Update a weather report."
+  },
+  {
+    "name": "update_forecast_map",
+    "description": "Update a forecast map."
+  },
+  {
+    "name": "update_package_label",
+    "description": "Update a package label."
+  },
+  {
+    "name": "update_parcel_locker",
+    "description": "Update a parcel locker."
+  },
+  {
+    "name": "update_order_receipt",
+    "description": "Update a order receipt."
+  },
+  {
+    "name": "update_delivery_window",
+    "description": "Update a delivery window."
+  },
+  {
+    "name": "update_room_temperature_log",
+    "description": "Update a room temperature log."
+  },
+  {
+    "name": "update_heating_schedule",
+    "description": "Update a heating schedule."
+  },
+  {
+    "name": "update_smart_plug",
+    "description": "Update a smart plug."
+  },
+  {
+    "name": "update_calendar_note",
+    "description": "Update a calendar note."
+  },
+  {
+    "name": "update_meeting_room",
+    "description": "Update a meeting room."
+  },
+  {
+    "name": "update_appointment_slot",
+    "description": "Update a appointment slot."
+  },
+  {
+    "name": "update_schedule_template",
+    "description": "Update a schedule template."
+  },
+  {
+    "name": "update_ride_receipt",
+    "description": "Update a ride receipt."
+  },
+  {
+    "name": "update_cab_fare",
+    "description": "Update a cab fare."
+  },
+  {
+    "name": "update_train_ticket",
+    "description": "Update a train ticket."
+  },
+  {
+    "name": "update_savings_goal",
+    "description": "Update a savings goal."
+  },
+  {
+    "name": "update_bank_statement",
+    "description": "Update a bank statement."
+  },
+  {
+    "name": "update_money_request",
+    "description": "Update a money request."
+  },
+  {
+    "name": "update_pdf_form",
+    "description": "Update a pdf form."
+  },
+  {
+    "name": "update_scanned_image",
+    "description": "Update a scanned image."
+  },
+  {
+    "name": "update_text_document",
+    "description": "Update a text document."
+  },
+  {
+    "name": "update_song_lyrics",
+    "description": "Update a song lyrics."
+  },
+  {
+    "name": "update_music_playlist",
+    "description": "Update a music playlist."
+  },
+  {
+    "name": "update_bug_report",
+    "description": "Update a bug report."
+  },
+  {
+    "name": "update_repo_branch",
+    "description": "Update a repo branch."
+  },
+  {
+    "name": "update_support_ticket",
+    "description": "Update a support ticket."
+  },
+  {
+    "name": "update_code_review",
+    "description": "Update a code review."
+  },
+  {
+    "name": "delete_text_message_reminder",
+    "description": "Delete a text message reminder."
+  },
+  {
+    "name": "delete_phone_call",
+    "description": "Delete a phone call."
+  },
+  {
+    "name": "delete_voicemail",
+    "description": "Delete a voicemail."
+  },
+  {
+    "name": "delete_group_chat",
+    "description": "Delete a group chat."
+  },
+  {
+    "name": "delete_chat_channel",
+    "description": "Delete a chat channel."
+  },
+  {
+    "name": "delete_team_announcement",
+    "description": "Delete a team announcement."
+  },
+  {
+    "name": "delete_email_template",
+    "description": "Delete a email template."
+  },
+  {
+    "name": "delete_email_signature",
+    "description": "Delete a email signature."
+  },
+  {
+    "name": "delete_email_newsletter",
+    "description": "Delete a email newsletter."
+  },
+  {
+    "name": "delete_inbox_rule",
+    "description": "Delete a inbox rule."
+  },
+  {
+    "name": "delete_client_note",
+    "description": "Delete a client note."
+  },
+  {
+    "name": "delete_currency_rate",
+    "description": "Delete a currency rate."
+  },
+  {
+    "name": "delete_exchange_alert",
+    "description": "Delete a exchange alert."
+  },
+  {
+    "name": "delete_weather_alert",
+    "description": "Delete a weather alert."
+  },
+  {
+    "name": "delete_weather_report",
+    "description": "Delete a weather report."
+  },
+  {
+    "name": "delete_forecast_map",
+    "description": "Delete a forecast map."
+  },
+  {
+    "name": "delete_package_label",
+    "description": "Delete a package label."
+  },
+  {
+    "name": "delete_parcel_locker",
+    "description": "Delete a parcel locker."
+  },
+  {
+    "name": "delete_order_receipt",
+    "description": "Delete a order receipt."
+  },
+  {
+    "name": "delete_delivery_window",
+    "description": "Delete a delivery window."
+  },
+  {
+    "name": "delete_room_temperature_log",
+    "description": "Delete a room temperature log."
+  },
+  {
+    "name": "delete_heating_schedule",
+    "description": "Delete a heating schedule."
+  },
+  {
+    "name": "delete_smart_plug",
+    "description": "Delete a smart plug."
+  },
+  {
+    "name": "delete_calendar_note",
+    "description": "Delete a calendar note."
+  },
+  {
+    "name": "delete_meeting_room",
+    "description": "Delete a meeting room."
+  },
+  {
+    "name": "delete_appointment_slot",
+    "description": "Delete a appointment slot."
+  },
+  {
+    "name": "delete_schedule_template",
+    "description": "Delete a schedule template."
+  },
+  {
+    "name": "delete_ride_receipt",
+    "description": "Delete a ride receipt."
+  },
+  {
+    "name": "delete_cab_fare",
+    "description": "Delete a cab fare."
+  },
+  {
+    "name": "delete_train_ticket",
+    "description": "Delete a train ticket."
+  },
+  {
+    "name": "delete_savings_goal",
+    "description": "Delete a savings goal."
+  },
+  {
+    "name": "delete_bank_statement",
+    "description": "Delete a bank statement."
+  },
+  {
+    "name": "delete_money_request",
+    "description": "Delete a money request."
+  },
+  {
+    "name": "delete_pdf_form",
+    "description": "Delete a pdf form."
+  },
+  {
+    "name": "delete_scanned_image",
+    "description": "Delete a scanned image."
+  },
+  {
+    "name": "delete_text_document",
+    "description": "Delete a text document."
+  },
+  {
+    "name": "delete_song_lyrics",
+    "description": "Delete a song lyrics."
+  },
+  {
+    "name": "delete_music_playlist",
+    "description": "Delete a music playlist."
+  },
+  {
+    "name": "delete_bug_report",
+    "description": "Delete a bug report."
+  },
+  {
+    "name": "delete_repo_branch",
+    "description": "Delete a repo branch."
+  },
+  {
+    "name": "delete_support_ticket",
+    "description": "Delete a support ticket."
+  },
+  {
+    "name": "delete_code_review",
+    "description": "Delete a code review."
+  },
+  {
+    "name": "list_text_message_reminder",
+    "description": "List a text message reminder."
+  },
+  {
+    "name": "list_phone_call",
+    "description": "List a phone call."
+  },
+  {
+    "name": "list_voicemail",
+    "description": "List a voicemail."
+  },
+  {
+    "name": "list_group_chat",
+    "description": "List a group chat."
+  },
+  {
+    "name": "list_chat_channel",
+    "description": "List a chat channel."
+  },
+  {
+    "name": "list_team_announcement",
+    "description": "List a team announcement."
+  },
+  {
+    "name": "list_email_template",
+    "description": "List a email template."
+  },
+  {
+    "name": "list_email_signature",
+    "description": "List a email signature."
+  },
+  {
+    "name": "list_email_newsletter",
+    "description": "List a email newsletter."
+  },
+  {
+    "name": "list_inbox_rule",
+    "description": "List a inbox rule."
+  },
+  {
+    "name": "list_client_note",
+    "description": "List a client note."
+  },
+  {
+    "name": "list_currency_rate",
+    "description": "List a currency rate."
+  },
+  {
+    "name": "list_exchange_alert",
+    "description": "List a exchange alert."
+  },
+  {
+    "name": "list_weather_alert",
+    "description": "List a weather alert."
+  },
+  {
+    "name": "list_weather_report",
+    "description": "List a weather report."
+  },
+  {
+    "name": "list_forecast_map",
+    "description": "List a forecast map."
+  },
+  {
+    "name": "list_package_label",
+    "description": "List a package label."
+  },
+  {
+    "name": "list_parcel_locker",
+    "description": "List a parcel locker."
+  },
+  {
+    "name": "list_order_receipt",
+    "description": "List a order receipt."
+  },
+  {
+    "name": "list_delivery_window",
+    "description": "List a delivery window."
+  },
+  {
+    "name": "list_room_temperature_log",
+    "description": "List a room temperature log."
+  },
+  {
+    "name": "list_heating_schedule",
+    "description": "List a heating schedule."
+  },
+  {
+    "name": "list_smart_plug",
+    "description": "List a smart plug."
+  },
+  {
+    "name": "list_calendar_note",
+    "description": "List a calendar note."
+  },
+  {
+    "name": "list_meeting_room",
+    "description": "List a meeting room."
+  },
+  {
+    "name": "list_appointment_slot",
+    "description": "List a appointment slot."
+  },
+  {
+    "name": "list_schedule_template",
+    "description": "List a schedule template."
+  },
+  {
+    "name": "list_ride_receipt",
+    "description": "List a ride receipt."
+  },
+  {
+    "name": "list_cab_fare",
+    "description": "List a cab fare."
+  },
+  {
+    "name": "list_train_ticket",
+    "description": "List a train ticket."
+  },
+  {
+    "name": "list_savings_goal",
+    "description": "List a savings goal."
+  },
+  {
+    "name": "list_bank_statement",
+    "description": "List a bank statement."
+  },
+  {
+    "name": "list_money_request",
+    "description": "List a money request."
+  },
+  {
+    "name": "list_pdf_form",
+    "description": "List a pdf form."
+  },
+  {
+    "name": "list_scanned_image",
+    "description": "List a scanned image."
+  },
+  {
+    "name": "list_text_document",
+    "description": "List a text document."
+  },
+  {
+    "name": "list_song_lyrics",
+    "description": "List a song lyrics."
+  },
+  {
+    "name": "list_music_playlist",
+    "description": "List a music playlist."
+  },
+  {
+    "name": "list_bug_report",
+    "description": "List a bug report."
+  },
+  {
+    "name": "list_repo_branch",
+    "description": "List a repo branch."
+  },
+  {
+    "name": "list_support_ticket",
+    "description": "List a support ticket."
+  },
+  {
+    "name": "list_code_review",
+    "description": "List a code review."
+  },
+  {
+    "name": "get_text_message_reminder",
+    "description": "Get a text message reminder."
+  },
+  {
+    "name": "get_phone_call",
+    "description": "Get a phone call."
+  },
+  {
+    "name": "get_voicemail",
+    "description": "Get a voicemail."
+  },
+  {
+    "name": "get_group_chat",
+    "description": "Get a group chat."
+  },
+  {
+    "name": "get_chat_channel",
+    "description": "Get a chat channel."
+  },
+  {
+    "name": "get_team_announcement",
+    "description": "Get a team announcement."
+  },
+  {
+    "name": "get_email_template",
+    "description": "Get a email template."
+  },
+  {
+    "name": "get_email_signature",
+    "description": "Get a email signature."
+  },
+  {
+    "name": "get_email_newsletter",
+    "description": "Get a email newsletter."
+  },
+  {
+    "name": "get_inbox_rule",
+    "description": "Get a inbox rule."
+  },
+  {
+    "name": "get_client_note",
+    "description": "Get a client note."
+  },
+  {
+    "name": "get_currency_rate",
+    "description": "Get a currency rate."
+  },
+  {
+    "name": "get_exchange_alert",
+    "description": "Get a exchange alert."
+  },
+  {
+    "name": "get_weather_alert",
+    "description": "Get a weather alert."
+  },
+  {
+    "name": "get_weather_report",
+    "description": "Get a weather report."
+  },
+  {
+    "name": "get_forecast_map",
+    "description": "Get a forecast map."
+  },
+  {
+    "name": "get_package_label",
+    "description": "Get a package label."
+  },
+  {
+    "name": "get_parcel_locker",
+    "description": "Get a parcel locker."
+  },
+  {
+    "name": "get_order_receipt",
+    "description": "Get a order receipt."
+  },
+  {
+    "name": "get_delivery_window",
+    "description": "Get a delivery window."
+  },
+  {
+    "name": "get_room_temperature_log",
+    "description": "Get a room temperature log."
+  },
+  {
+    "name": "get_heating_schedule",
+    "description": "Get a heating schedule."
+  },
+  {
+    "name": "get_smart_plug",
+    "description": "Get a smart plug."
+  },
+  {
+    "name": "get_calendar_note",
+    "description": "Get a calendar note."
+  },
+  {
+    "name": "get_meeting_room",
+    "description": "Get a meeting room."
+  },
+  {
+    "name": "get_appointment_slot",
+    "description": "Get a appointment slot."
+  },
+  {
+    "name": "get_schedule_template",
+    "description": "Get a schedule template."
+  },
+  {
+    "name": "get_ride_receipt",
+    "description": "Get a ride receipt."
+  },
+  {
+    "name": "get_cab_fare",
+    "description": "Get a cab fare."
+  },
+  {
+    "name": "get_train_ticket",
+    "description": "Get a train ticket."
+  },
+  {
+    "name": "get_savings_goal",
+    "description": "Get a savings goal."
+  },
+  {
+    "name": "get_bank_statement",
+    "description": "Get a bank statement."
+  },
+  {
+    "name": "get_money_request",
+    "description": "Get a money request."
+  },
+  {
+    "name": "get_pdf_form",
+    "description": "Get a pdf form."
+  },
+  {
+    "name": "get_scanned_image",
+    "description": "Get a scanned image."
+  },
+  {
+    "name": "get_text_document",
+    "description": "Get a text document."
+  },
+  {
+    "name": "get_song_lyrics",
+    "description": "Get a song lyrics."
+  },
+  {
+    "name": "get_music_playlist",
+    "description": "Get a music playlist."
+  },
+  {
+    "name": "get_bug_report",
+    "description": "Get a bug report."
+  },
+  {
+    "name": "get_repo_branch",
+    "description": "Get a repo branch."
+  },
+  {
+    "name": "get_support_ticket",
+    "description": "Get a support ticket."
+  },
+  {
+    "name": "get_code_review",
+    "description": "Get a code review."
+  },
+  {
+    "name": "schedule_text_message_reminder",
+    "description": "Schedule a text message reminder."
+  },
+  {
+    "name": "schedule_phone_call",
+    "description": "Schedule a phone call."
+  },
+  {
+    "name": "schedule_voicemail",
+    "description": "Schedule a voicemail."
+  },
+  {
+    "name": "schedule_group_chat",
+    "description": "Schedule a group chat."
+  },
+  {
+    "name": "schedule_chat_channel",
+    "description": "Schedule a chat channel."
+  },
+  {
+    "name": "schedule_team_announcement",
+    "description": "Schedule a team announcement."
+  },
+  {
+    "name": "schedule_email_template",
+    "description": "Schedule a email template."
+  },
+  {
+    "name": "schedule_email_signature",
+    "description": "Schedule a email signature."
+  },
+  {
+    "name": "schedule_email_newsletter",
+    "description": "Schedule a email newsletter."
+  },
+  {
+    "name": "schedule_inbox_rule",
+    "description": "Schedule a inbox rule."
+  },
+  {
+    "name": "schedule_client_note",
+    "description": "Schedule a client note."
+  },
+  {
+    "name": "schedule_currency_rate",
+    "description": "Schedule a currency rate."
+  },
+  {
+    "name": "schedule_exchange_alert",
+    "description": "Schedule a exchange alert."
+  },
+  {
+    "name": "schedule_weather_alert",
+    "description": "Schedule a weather alert."
+  },
+  {
+    "name": "schedule_weather_report",
+    "description": "Schedule a weather report."
+  },
+  {
+    "name": "schedule_forecast_map",
+    "description": "Schedule a forecast map."
+  },
+  {
+    "name": "schedule_package_label",
+    "description": "Schedule a package label."
+  },
+  {
+    "name": "schedule_parcel_locker",
+    "description": "Schedule a parcel locker."
+  },
+  {
+    "name": "schedule_order_receipt",
+    "description": "Schedule a order receipt."
+  },
+  {
+    "name": "schedule_delivery_window",
+    "description": "Schedule a delivery window."
+  },
+  {
+    "name": "schedule_room_temperature_log",
+    "description": "Schedule a room temperature log."
+  },
+  {
+    "name": "schedule_heating_schedule",
+    "description": "Schedule a heating schedule."
+  },
+  {
+    "name": "schedule_smart_plug",
+    "description": "Schedule a smart plug."
+  },
+  {
+    "name": "schedule_calendar_note",
+    "description": "Schedule a calendar note."
+  },
+  {
+    "name": "schedule_meeting_room",
+    "description": "Schedule a meeting room."
+  },
+  {
+    "name": "schedule_appointment_slot",
+    "description": "Schedule a appointment slot."
+  },
+  {
+    "name": "schedule_schedule_template",
+    "description": "Schedule a schedule template."
+  },
+  {
+    "name": "schedule_ride_receipt",
+    "description": "Schedule a ride receipt."
+  },
+  {
+    "name": "schedule_cab_fare",
+    "description": "Schedule a cab fare."
+  },
+  {
+    "name": "schedule_train_ticket",
+    "description": "Schedule a train ticket."
+  },
+  {
+    "name": "schedule_savings_goal",
+    "description": "Schedule a savings goal."
+  },
+  {
+    "name": "schedule_bank_statement",
+    "description": "Schedule a bank statement."
+  },
+  {
+    "name": "schedule_money_request",
+    "description": "Schedule a money request."
+  },
+  {
+    "name": "schedule_pdf_form",
+    "description": "Schedule a pdf form."
+  },
+  {
+    "name": "schedule_scanned_image",
+    "description": "Schedule a scanned image."
+  },
+  {
+    "name": "schedule_text_document",
+    "description": "Schedule a text document."
+  },
+  {
+    "name": "schedule_song_lyrics",
+    "description": "Schedule a song lyrics."
+  },
+  {
+    "name": "schedule_music_playlist",
+    "description": "Schedule a music playlist."
+  },
+  {
+    "name": "schedule_bug_report",
+    "description": "Schedule a bug report."
+  },
+  {
+    "name": "schedule_repo_branch",
+    "description": "Schedule a repo branch."
+  },
+  {
+    "name": "schedule_support_ticket",
+    "description": "Schedule a support ticket."
+  },
+  {
+    "name": "schedule_code_review",
+    "description": "Schedule a code review."
+  },
+  {
+    "name": "cancel_text_message_reminder",
+    "description": "Cancel a text message reminder."
+  },
+  {
+    "name": "cancel_phone_call",
+    "description": "Cancel a phone call."
+  },
+  {
+    "name": "cancel_voicemail",
+    "description": "Cancel a voicemail."
+  },
+  {
+    "name": "cancel_group_chat",
+    "description": "Cancel a group chat."
+  },
+  {
+    "name": "cancel_chat_channel",
+    "description": "Cancel a chat channel."
+  },
+  {
+    "name": "cancel_team_announcement",
+    "description": "Cancel a team announcement."
+  },
+  {
+    "name": "cancel_email_template",
+    "description": "Cancel a email template."
+  },
+  {
+    "name": "cancel_email_signature",
+    "description": "Cancel a email signature."
+  },
+  {
+    "name": "cancel_email_newsletter",
+    "description": "Cancel a email newsletter."
+  },
+  {
+    "name": "cancel_inbox_rule",
+    "description": "Cancel a inbox rule."
+  },
+  {
+    "name": "cancel_client_note",
+    "description": "Cancel a client note."
+  },
+  {
+    "name": "cancel_currency_rate",
+    "description": "Cancel a currency rate."
+  },
+  {
+    "name": "cancel_exchange_alert",
+    "description": "Cancel a exchange alert."
+  },
+  {
+    "name": "cancel_weather_alert",
+    "description": "Cancel a weather alert."
+  },
+  {
+    "name": "cancel_weather_report",
+    "description": "Cancel a weather report."
+  },
+  {
+    "name": "cancel_forecast_map",
+    "description": "Cancel a forecast map."
+  },
+  {
+    "name": "cancel_package_label",
+    "description": "Cancel a package label."
+  },
+  {
+    "name": "cancel_parcel_locker",
+    "description": "Cancel a parcel locker."
+  },
+  {
+    "name": "cancel_order_receipt",
+    "description": "Cancel a order receipt."
+  },
+  {
+    "name": "cancel_delivery_window",
+    "description": "Cancel a delivery window."
+  },
+  {
+    "name": "cancel_room_temperature_log",
+    "description": "Cancel a room temperature log."
+  },
+  {
+    "name": "cancel_heating_schedule",
+    "description": "Cancel a heating schedule."
+  },
+  {
+    "name": "cancel_smart_plug",
+    "description": "Cancel a smart plug."
+  },
+  {
+    "name": "cancel_calendar_note",
+    "description": "Cancel a calendar note."
+  },
+  {
+    "name": "cancel_meeting_room",
+    "description": "Cancel a meeting room."
+  },
+  {
+    "name": "cancel_appointment_slot",
+    "description": "Cancel a appointment slot."
+  },
+  {
+    "name": "cancel_schedule_template",
+    "description": "Cancel a schedule template."
+  },
+  {
+    "name": "cancel_ride_receipt",
+    "description": "Cancel a ride receipt."
+  },
+  {
+    "name": "cancel_cab_fare",
+    "description": "Cancel a cab fare."
+  },
+  {
+    "name": "cancel_train_ticket",
+    "description": "Cancel a train ticket."
+  },
+  {
+    "name": "cancel_savings_goal",
+    "description": "Cancel a savings goal."
+  },
+  {
+    "name": "cancel_bank_statement",
+    "description": "Cancel a bank statement."
+  },
+  {
+    "name": "cancel_money_request",
+    "description": "Cancel a money request."
+  },
+  {
+    "name": "cancel_pdf_form",
+    "description": "Cancel a pdf form."
+  },
+  {
+    "name": "cancel_scanned_image",
+    "description": "Cancel a scanned image."
+  },
+  {
+    "name": "cancel_text_document",
+    "description": "Cancel a text document."
+  },
+  {
+    "name": "cancel_song_lyrics",
+    "description": "Cancel a song lyrics."
+  },
+  {
+    "name": "cancel_music_playlist",
+    "description": "Cancel a music playlist."
+  },
+  {
+    "name": "cancel_bug_report",
+    "description": "Cancel a bug report."
+  },
+  {
+    "name": "cancel_repo_branch",
+    "description": "Cancel a repo branch."
+  },
+  {
+    "name": "cancel_support_ticket",
+    "description": "Cancel a support ticket."
+  },
+  {
+    "name": "cancel_code_review",
+    "description": "Cancel a code review."
+  },
+  {
+    "name": "export_text_message_reminder",
+    "description": "Export a text message reminder."
+  },
+  {
+    "name": "export_phone_call",
+    "description": "Export a phone call."
+  },
+  {
+    "name": "export_voicemail",
+    "description": "Export a voicemail."
+  },
+  {
+    "name": "export_group_chat",
+    "description": "Export a group chat."
+  },
+  {
+    "name": "export_chat_channel",
+    "description": "Export a chat channel."
+  },
+  {
+    "name": "export_team_announcement",
+    "description": "Export a team announcement."
+  },
+  {
+    "name": "export_email_template",
+    "description": "Export a email template."
+  },
+  {
+    "name": "export_email_signature",
+    "description": "Export a email signature."
+  },
+  {
+    "name": "export_email_newsletter",
+    "description": "Export a email newsletter."
+  },
+  {
+    "name": "export_inbox_rule",
+    "description": "Export a inbox rule."
+  },
+  {
+    "name": "export_client_note",
+    "description": "Export a client note."
+  },
+  {
+    "name": "export_currency_rate",
+    "description": "Export a currency rate."
+  },
+  {
+    "name": "export_exchange_alert",
+    "description": "Export a exchange alert."
+  },
+  {
+    "name": "export_weather_alert",
+    "description": "Export a weather alert."
+  },
+  {
+    "name": "export_weather_report",
+    "description": "Export a weather report."
+  },
+  {
+    "name": "export_forecast_map",
+    "description": "Export a forecast map."
+  },
+  {
+    "name": "export_package_label",
+    "description": "Export a package label."
+  },
+  {
+    "name": "export_parcel_locker",
+    "description": "Export a parcel locker."
+  },
+  {
+    "name": "export_order_receipt",
+    "description": "Export a order receipt."
+  },
+  {
+    "name": "export_delivery_window",
+    "description": "Export a delivery window."
+  },
+  {
+    "name": "export_room_temperature_log",
+    "description": "Export a room temperature log."
+  },
+  {
+    "name": "export_heating_schedule",
+    "description": "Export a heating schedule."
+  },
+  {
+    "name": "export_smart_plug",
+    "description": "Export a smart plug."
+  },
+  {
+    "name": "export_calendar_note",
+    "description": "Export a calendar note."
+  },
+  {
+    "name": "export_meeting_room",
+    "description": "Export a meeting room."
+  },
+  {
+    "name": "export_appointment_slot",
+    "description": "Export a appointment slot."
+  },
+  {
+    "name": "export_schedule_template",
+    "description": "Export a schedule template."
+  },
+  {
+    "name": "export_ride_receipt",
+    "description": "Export a ride receipt."
+  },
+  {
+    "name": "export_cab_fare",
+    "description": "Export a cab fare."
+  },
+  {
+    "name": "export_train_ticket",
+    "description": "Export a train ticket."
+  },
+  {
+    "name": "export_savings_goal",
+    "description": "Export a savings goal."
+  },
+  {
+    "name": "export_bank_statement",
+    "description": "Export a bank statement."
+  },
+  {
+    "name": "export_money_request",
+    "description": "Export a money request."
+  },
+  {
+    "name": "export_pdf_form",
+    "description": "Export a pdf form."
+  },
+  {
+    "name": "export_scanned_image",
+    "description": "Export a scanned image."
+  },
+  {
+    "name": "export_text_document",
+    "description": "Export a text document."
+  },
+  {
+    "name": "export_song_lyrics",
+    "description": "Export a song lyrics."
+  },
+  {
+    "name": "export_music_playlist",
+    "description": "Export a music playlist."
+  },
+  {
+    "name": "export_bug_report",
+    "description": "Export a bug report."
+  },
+  {
+    "name": "export_repo_branch",
+    "description": "Export a repo branch."
+  },
+  {
+    "name": "export_support_ticket",
+    "description": "Export a support ticket."
+  },
+  {
+    "name": "export_code_review",
+    "description": "Export a code review."
+  },
+  {
+    "name": "share_text_message_reminder",
+    "description": "Share a text message reminder."
+  },
+  {
+    "name": "share_phone_call",
+    "description": "Share a phone call."
+  },
+  {
+    "name": "share_voicemail",
+    "description": "Share a voicemail."
+  },
+  {
+    "name": "share_group_chat",
+    "description": "Share a group chat."
+  },
+  {
+    "name": "share_chat_channel",
+    "description": "Share a chat channel."
+  },
+  {
+    "name": "share_team_announcement",
+    "description": "Share a team announcement."
+  },
+  {
+    "name": "share_email_template",
+    "description": "Share a email template."
+  },
+  {
+    "name": "share_email_signature",
+    "description": "Share a email signature."
+  },
+  {
+    "name": "share_email_newsletter",
+    "description": "Share a email newsletter."
+  },
+  {
+    "name": "share_inbox_rule",
+    "description": "Share a inbox rule."
+  },
+  {
+    "name": "share_client_note",
+    "description": "Share a client note."
+  },
+  {
+    "name": "share_currency_rate",
+    "description": "Share a currency rate."
+  },
+  {
+    "name": "share_exchange_alert",
+    "description": "Share a exchange alert."
+  },
+  {
+    "name": "share_weather_alert",
+    "description": "Share a weather alert."
+  },
+  {
+    "name": "share_weather_report",
+    "description": "Share a weather report."
+  },
+  {
+    "name": "share_forecast_map",
+    "description": "Share a forecast map."
+  },
+  {
+    "name": "share_package_label",
+    "description": "Share a package label."
+  },
+  {
+    "name": "share_parcel_locker",
+    "description": "Share a parcel locker."
+  },
+  {
+    "name": "share_order_receipt",
+    "description": "Share a order receipt."
+  },
+  {
+    "name": "share_delivery_window",
+    "description": "Share a delivery window."
+  },
+  {
+    "name": "share_room_temperature_log",
+    "description": "Share a room temperature log."
+  },
+  {
+    "name": "share_heating_schedule",
+    "description": "Share a heating schedule."
+  },
+  {
+    "name": "share_smart_plug",
+    "description": "Share a smart plug."
+  },
+  {
+    "name": "share_calendar_note",
+    "description": "Share a calendar note."
+  },
+  {
+    "name": "share_meeting_room",
+    "description": "Share a meeting room."
+  },
+  {
+    "name": "share_appointment_slot",
+    "description": "Share a appointment slot."
+  },
+  {
+    "name": "share_schedule_template",
+    "description": "Share a schedule template."
+  },
+  {
+    "name": "share_ride_receipt",
+    "description": "Share a ride receipt."
+  },
+  {
+    "name": "share_cab_fare",
+    "description": "Share a cab fare."
+  },
+  {
+    "name": "share_train_ticket",
+    "description": "Share a train ticket."
+  },
+  {
+    "name": "share_savings_goal",
+    "description": "Share a savings goal."
+  },
+  {
+    "name": "share_bank_statement",
+    "description": "Share a bank statement."
+  },
+  {
+    "name": "share_money_request",
+    "description": "Share a money request."
+  },
+  {
+    "name": "share_pdf_form",
+    "description": "Share a pdf form."
+  },
+  {
+    "name": "share_scanned_image",
+    "description": "Share a scanned image."
+  },
+  {
+    "name": "share_text_document",
+    "description": "Share a text document."
+  },
+  {
+    "name": "share_song_lyrics",
+    "description": "Share a song lyrics."
+  },
+  {
+    "name": "share_music_playlist",
+    "description": "Share a music playlist."
+  },
+  {
+    "name": "share_bug_report",
+    "description": "Share a bug report."
+  },
+  {
+    "name": "share_repo_branch",
+    "description": "Share a repo branch."
+  },
+  {
+    "name": "share_support_ticket",
+    "description": "Share a support ticket."
+  },
+  {
+    "name": "share_code_review",
+    "description": "Share a code review."
+  },
+  {
+    "name": "archive_text_message_reminder",
+    "description": "Archive a text message reminder."
+  },
+  {
+    "name": "archive_phone_call",
+    "description": "Archive a phone call."
+  },
+  {
+    "name": "archive_voicemail",
+    "description": "Archive a voicemail."
+  },
+  {
+    "name": "archive_group_chat",
+    "description": "Archive a group chat."
+  },
+  {
+    "name": "archive_chat_channel",
+    "description": "Archive a chat channel."
+  },
+  {
+    "name": "archive_team_announcement",
+    "description": "Archive a team announcement."
+  },
+  {
+    "name": "archive_email_template",
+    "description": "Archive a email template."
+  },
+  {
+    "name": "archive_email_signature",
+    "description": "Archive a email signature."
+  },
+  {
+    "name": "archive_email_newsletter",
+    "description": "Archive a email newsletter."
+  },
+  {
+    "name": "archive_inbox_rule",
+    "description": "Archive a inbox rule."
+  },
+  {
+    "name": "archive_client_note",
+    "description": "Archive a client note."
+  },
+  {
+    "name": "archive_currency_rate",
+    "description": "Archive a currency rate."
+  },
+  {
+    "name": "archive_exchange_alert",
+    "description": "Archive a exchange alert."
+  },
+  {
+    "name": "archive_weather_alert",
+    "description": "Archive a weather alert."
+  },
+  {
+    "name": "archive_weather_report",
+    "description": "Archive a weather report."
+  },
+  {
+    "name": "archive_forecast_map",
+    "description": "Archive a forecast map."
+  },
+  {
+    "name": "archive_package_label",
+    "description": "Archive a package label."
+  },
+  {
+    "name": "archive_parcel_locker",
+    "description": "Archive a parcel locker."
+  },
+  {
+    "name": "archive_order_receipt",
+    "description": "Archive a order receipt."
+  },
+  {
+    "name": "archive_delivery_window",
+    "description": "Archive a delivery window."
+  },
+  {
+    "name": "archive_room_temperature_log",
+    "description": "Archive a room temperature log."
+  },
+  {
+    "name": "archive_heating_schedule",
+    "description": "Archive a heating schedule."
+  },
+  {
+    "name": "archive_smart_plug",
+    "description": "Archive a smart plug."
+  },
+  {
+    "name": "archive_calendar_note",
+    "description": "Archive a calendar note."
+  },
+  {
+    "name": "archive_meeting_room",
+    "description": "Archive a meeting room."
+  },
+  {
+    "name": "archive_appointment_slot",
+    "description": "Archive a appointment slot."
+  },
+  {
+    "name": "archive_schedule_template",
+    "description": "Archive a schedule template."
+  },
+  {
+    "name": "archive_ride_receipt",
+    "description": "Archive a ride receipt."
+  },
+  {
+    "name": "archive_cab_fare",
+    "description": "Archive a cab fare."
+  },
+  {
+    "name": "archive_train_ticket",
+    "description": "Archive a train ticket."
+  },
+  {
+    "name": "archive_savings_goal",
+    "description": "Archive a savings goal."
+  },
+  {
+    "name": "archive_bank_statement",
+    "description": "Archive a bank statement."
+  },
+  {
+    "name": "archive_money_request",
+    "description": "Archive a money request."
+  },
+  {
+    "name": "archive_pdf_form",
+    "description": "Archive a pdf form."
+  },
+  {
+    "name": "archive_scanned_image",
+    "description": "Archive a scanned image."
+  },
+  {
+    "name": "archive_text_document",
+    "description": "Archive a text document."
+  },
+  {
+    "name": "archive_song_lyrics",
+    "description": "Archive a song lyrics."
+  },
+  {
+    "name": "archive_music_playlist",
+    "description": "Archive a music playlist."
+  },
+  {
+    "name": "archive_bug_report",
+    "description": "Archive a bug report."
+  },
+  {
+    "name": "archive_repo_branch",
+    "description": "Archive a repo branch."
+  },
+  {
+    "name": "archive_support_ticket",
+    "description": "Archive a support ticket."
+  },
+  {
+    "name": "archive_code_review",
+    "description": "Archive a code review."
+  },
+  {
+    "name": "search_text_message_reminder",
+    "description": "Search a text message reminder."
+  },
+  {
+    "name": "search_phone_call",
+    "description": "Search a phone call."
+  },
+  {
+    "name": "search_voicemail",
+    "description": "Search a voicemail."
+  },
+  {
+    "name": "search_group_chat",
+    "description": "Search a group chat."
+  },
+  {
+    "name": "search_chat_channel",
+    "description": "Search a chat channel."
+  },
+  {
+    "name": "search_team_announcement",
+    "description": "Search a team announcement."
+  },
+  {
+    "name": "search_email_template",
+    "description": "Search a email template."
+  },
+  {
+    "name": "search_email_signature",
+    "description": "Search a email signature."
+  },
+  {
+    "name": "search_email_newsletter",
+    "description": "Search a email newsletter."
+  },
+  {
+    "name": "search_inbox_rule",
+    "description": "Search a inbox rule."
+  },
+  {
+    "name": "search_client_note",
+    "description": "Search a client note."
+  },
+  {
+    "name": "search_currency_rate",
+    "description": "Search a currency rate."
+  },
+  {
+    "name": "search_exchange_alert",
+    "description": "Search a exchange alert."
+  },
+  {
+    "name": "search_weather_alert",
+    "description": "Search a weather alert."
+  },
+  {
+    "name": "search_weather_report",
+    "description": "Search a weather report."
+  },
+  {
+    "name": "search_forecast_map",
+    "description": "Search a forecast map."
+  },
+  {
+    "name": "search_package_label",
+    "description": "Search a package label."
+  },
+  {
+    "name": "search_parcel_locker",
+    "description": "Search a parcel locker."
+  },
+  {
+    "name": "search_order_receipt",
+    "description": "Search a order receipt."
+  },
+  {
+    "name": "search_delivery_window",
+    "description": "Search a delivery window."
+  },
+  {
+    "name": "search_room_temperature_log",
+    "description": "Search a room temperature log."
+  },
+  {
+    "name": "search_heating_schedule",
+    "description": "Search a heating schedule."
+  },
+  {
+    "name": "search_smart_plug",
+    "description": "Search a smart plug."
+  },
+  {
+    "name": "search_calendar_note",
+    "description": "Search a calendar note."
+  },
+  {
+    "name": "search_meeting_room",
+    "description": "Search a meeting room."
+  },
+  {
+    "name": "search_appointment_slot",
+    "description": "Search a appointment slot."
+  },
+  {
+    "name": "search_schedule_template",
+    "description": "Search a schedule template."
+  },
+  {
+    "name": "search_ride_receipt",
+    "description": "Search a ride receipt."
+  },
+  {
+    "name": "search_cab_fare",
+    "description": "Search a cab fare."
+  },
+  {
+    "name": "search_train_ticket",
+    "description": "Search a train ticket."
+  },
+  {
+    "name": "search_savings_goal",
+    "description": "Search a savings goal."
+  },
+  {
+    "name": "search_bank_statement",
+    "description": "Search a bank statement."
+  },
+  {
+    "name": "search_money_request",
+    "description": "Search a money request."
+  },
+  {
+    "name": "search_pdf_form",
+    "description": "Search a pdf form."
+  },
+  {
+    "name": "search_scanned_image",
+    "description": "Search a scanned image."
+  },
+  {
+    "name": "search_text_document",
+    "description": "Search a text document."
+  },
+  {
+    "name": "search_song_lyrics",
+    "description": "Search a song lyrics."
+  },
+  {
+    "name": "search_music_playlist",
+    "description": "Search a music playlist."
+  },
+  {
+    "name": "search_bug_report",
+    "description": "Search a bug report."
+  },
+  {
+    "name": "search_repo_branch",
+    "description": "Search a repo branch."
+  },
+  {
+    "name": "search_support_ticket",
+    "description": "Search a support ticket."
+  },
+  {
+    "name": "search_code_review",
+    "description": "Search a code review."
+  }
+]
